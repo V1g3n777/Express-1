@@ -1,0 +1,15 @@
+{
+  "name": "exp-1",
+  "version": "1.0.0",
+  "description": "working with GET and Querry params using express.js",
+  "license": "ISC",
+  "author": "Vigen",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

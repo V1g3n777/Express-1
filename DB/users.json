@@ -1,0 +1,44 @@
+[
+    {
+        "id": 1,
+        "name": "John Doe",
+        "email": "john.doe@example.com",
+        "gender": "male",
+        "age": 30
+    },
+    {
+        "id": 2,
+        "name": "Jane Smith",
+        "email": "jane.smith@example.com",
+        "gender": "female",
+        "age": 25
+    },
+    {
+        "id": 3,
+        "name": "Alice Johnson",
+        "email": "alice.johnson@example.com",
+        "gender": "female",
+        "age": 28
+    },
+    {
+        "id": 4,
+        "name": "Bob Brown",
+        "email": "bob.brown@example.com",
+        "gender": "male",
+        "age": 35
+    },
+    {
+        "id": 5,
+        "name": "Charlie Davis",
+        "email": "charlie.davis@example.com",
+        "gender": "male",
+        "age": 40
+    },
+    {
+        "id": 6,
+        "name": "Emily Wilson",
+        "email": "emily.wilson@example.com",
+        "gender": "female",
+        "age": 32
+    }
+]
